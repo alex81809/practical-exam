@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical Assignment</title>
+    <style>
+        .flex {
+            display: flex;
+        }
+
+        body {
+            background-color:rgb(255, 255, 245);
+            color: #000000;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        img {
+            height: 50px;
+            width: 50px;
+            margin-right: 10px;
+        }
+
+        img:active {
+            transform: translateY(2px);
+        }
+
+        video {
+            width: 200px;
+            height: 200px;
+        }
+
+        table {
+            background-color: white;
+            border: 3px solid black;
+            color: rgb(47, 47, 65);
+            margin-bottom: 30px;
+            border-radius: 2px;
+            padding: 2px;
+            height: 200px;
+            margin-left: 170px;
+        }
+
+        td {
+            padding: 5px;
+        }
+
+        th {
+            padding: 5px;
+            background-color:rgb(237, 241, 244);
+            color: rgb(29, 29, 43);
+        }
+
+        form {
+            background-color: white;
+            border: 3px solid black;
+            color: rgb(47, 47, 65);
+            width: 300px;
+            padding-top: 10px;
+            padding-left: 10px;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            margin-left: 240px;
+        }
+
+        h1 {
+            margin-top: 5px;
+            color: maroon;
+        }
+
+        .section {
+            background-color: white;
+            border: 2px solid black;
+            margin-bottom: 30px;
+            padding-left: 10px;
+            padding-top: 5px;
+            padding-right: 5px;
+            width: 800px;
+            text-align: left;
+        }
+
+        button {
+            margin-bottom: 30px;
+            background-color: rgb(237, 241, 244);
+            border: 3px solid rgb(138, 151, 160);
+            border-radius: 2px;
+            padding: 5px;
+            color: rgb(138, 151, 160);
+        }
+
+        .submit {
+            margin-left: 115px;
+            background-color: rgb(237, 241, 244);
+            border: 3px solid rgb(138, 151, 160);
+            border-radius: 2px;
+            padding: 8px;
+            color: rgb(138, 151, 160);
+        }
+
+        ::selection {
+            background-color: rgba(0, 49, 128, 0.177);
+        }
+    </style>
+</head>
+
+<body>
+    <!--The Library of Babel-->
+    <center>
+        <div class="section">
+            <div class="flex">
+                <img src="information-icon.png" alt="info">
+                <h1>The Library of Babel</h1>
+            </div>
+
+            <h2>What is the Library of Babel?</h2>
+            <p>"The Library of Babel" (Spanish: La biblioteca de Babel) is a short story by Argentine author and
+                librarian
+                Jorge Luis
+                Borges (1899–1986), conceiving of a universe in the form of a vast library containing all possible
+                410-page
+                books of a
+                certain format and character set.</p>
+
+            <h3>Origin</h3>
+            <p>The story was originally published in Spanish in Borges' 1941 collection of stories El jardín de senderos
+                que
+                se
+                bifurcan (The Garden of Forking Paths). That entire book was, in turn, included within his
+                much-reprinted
+                Ficciones
+                (1944). Two English-language translations appeared approximately simultaneously in 1962, one by James E.
+                Irby in a
+                diverse collection of Borges's works titled Labyrinths and the other by Anthony Kerrigan as part of a
+                collaborative
+                translation of the entirety of Ficciones.</p>
+        </div>
+
+        <!--Student Information Table-->
+        <div class="section">
+            <div class="flex">
+                <img src="information-icon.png" alt="info">
+                <h1>Student Information Table</h1>
+            </div>
+
+            <table border="1">
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Course</th>
+                    <th>Marks</th>
+                </tr>
+
+                <tr>
+                    <td>001</td>
+                    <td>Jane Smith</td>
+                    <td>Computer Science</td>
+                    <td>85</td>
+                </tr>
+
+                <tr>
+                    <td>002</td>
+                    <td>John Doe</td>
+                    <td>Mathematics</td>
+                    <td>90</td>
+                </tr>
+
+                <tr>
+                    <td>003</td>
+                    <td>Emily Johnson</td>
+                    <td>Physics</td>
+                    <td>88</td>
+                </tr>
+
+                <tr>
+                    <td>004</td>
+                    <td>Michael Brown</td>
+                    <td>Chemistry</td>
+                    <td>92</td>
+                </tr>
+            </table>
+
+            <!--Student Registration Form-->
+            <div class="flex">
+                <img src="information-icon.png" alt="info">
+                <h1>Student Registration Form</h1>
+            </div>
+
+            <form>
+                <label>Full Name: </label>
+                <input type="text" placeholder="..."><br><br>
+
+                <label>Email Address:</label>
+                <input type="email" placeholder="..."><br><br>
+
+                <label>Password: </label>
+                <input type="password" placeholder="..."><br><br>
+
+                <label>Gender:</label>
+                <select>
+                    <option>Select</option>
+                    <option>Boy</option>
+                    <option>Girl</option>
+                    <option>Other</option>
+                </select><br><br>
+
+                <label>Comments:</label>
+                <input type="text" placeholder="..."><br><br>
+
+                <input type="submit" value="Submit" class="submit">
+            </form>
+
+
+            <!--Alert-->
+            <div class="flex">
+                <img src="information-icon.png" alt="info">
+                <h1>Alert</h1>
+            </div>
+            <button onclick="showAlert()">Click Me</button>
+        </div>
+
+        <!--Music-->
+        <div class="section">
+            <div class="flex">
+                <img src="information-icon.png" alt="info">
+                <h1>Music</h1>
+            </div>
+            <video controls autoplay muted>
+                <source src="She is A Witch.mp4" type="video/mp4">
+            </video>
+        
+            <audio controls autoplay loop muted>
+                <source src="The World We Knew.mp3" type="audio/mp3">
+            </audio>
+        </div>
+    </center>
+
+    <script>
+        function showAlert() {
+            alert("This is an alert message")
+        }
+    </script>
+</body>
+
+</html>
